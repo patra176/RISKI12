@@ -1,0 +1,68 @@
+/* =====================================================================
+   Custom Style - Marketplace Toko Alat Bulu Tangkis
+   ===================================================================== */
+
+body {
+    background-color: #f5f7fa;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.navbar-brand i { color: #ffc107; }
+
+/* Kartu produk */
+.produk-card {
+    transition: transform .2s, box-shadow .2s;
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .07);
+    height: 100%;
+}
+.produk-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .13);
+}
+.produk-card .produk-img {
+    height: 200px;
+    object-fit: cover;
+    background: #fff;
+}
+.produk-card .harga {
+    color: #e63946;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Banner hero */
+.hero {
+    background: linear-gradient(135deg, #1d3557 0%, #457b9d 100%);
+    color: #fff;
+    border-radius: .75rem;
+}
+
+/* Detail produk */
+.detail-img {
+    width: 100%;
+    border-radius: .75rem;
+    background: #fff;
+    object-fit: cover;
+}
+
+/* Dashboard admin */
+.stat-card {
+    border: none;
+    border-radius: .75rem;
+    color: #fff;
+}
+.stat-card .stat-angka { font-size: 1.9rem; font-weight: 700; }
+.stat-card .stat-ikon  { font-size: 2.4rem; opacity: .40; }
+
+/* Tabel */
+.table thead th { background: #1d3557; color: #fff; vertical-align: middle; }
+
+/* Gambar kecil di keranjang */
+.krj-img { width: 70px; height: 70px; object-fit: cover; border-radius: .5rem; background: #fff; }
+
+/* Thumbnail kecil di admin */
+.thumb-admin { width: 55px; height: 55px; object-fit: cover; border-radius: .4rem; background: #fff; }
+
+/* Footer */
+footer a { color: #ffc107; text-decoration: none; }
